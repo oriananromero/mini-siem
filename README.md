@@ -42,8 +42,6 @@ Nota: Se requiere ejecución con privilegios (sudo) para que Scapy pueda poner l
 * **[ ] PCAP Export:** Función para volcar automáticamente el tráfico sospechoso a un archivo .pcap para análisis forense posterior en Wireshark.
 
 ## 📸 Demostración de Alertas
-- Resumen simple de un paquete.
-  <img width="1175" height="662" alt="packet_summary" src="https://github.com/user-attachments/assets/525cc985-86f1-4190-9c32-7ff10cf28962" />
 
 - Filtro de SYN packs
   <img width="1589" height="767" alt="syn_filter" src="https://github.com/user-attachments/assets/f31d3c38-563c-479d-880a-ccf3b35f1d29" />
