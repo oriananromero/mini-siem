@@ -44,9 +44,11 @@ Nota: Se requiere ejecución con privilegios (sudo) para que Scapy pueda poner l
 ## 📸 Demostración de Alertas
 
 - Filtro de SYN packs
+  
   <img width="1589" height="767" alt="syn_filter" src="https://github.com/user-attachments/assets/f31d3c38-563c-479d-880a-ccf3b35f1d29" />
 
 - Falsos positivos
+  
   <img width="610" height="304" alt="false_positives" src="https://github.com/user-attachments/assets/17f18277-9938-478b-9e05-fca7acf3877b" />
 
 
